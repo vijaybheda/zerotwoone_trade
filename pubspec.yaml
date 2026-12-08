@@ -21,6 +21,8 @@ dependencies:
 
   fast_cached_network_image: ^1.3.3+5
 
+  flutter_svg: ^2.0.17
+
 dev_dependencies:
   very_good_analysis: ^10.0.0
   flutter_launcher_icons: ^0.14.4
