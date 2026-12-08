@@ -1,197 +1,260 @@
 # 021 Trade
 
-A Flutter trading app built for the 021 assignment: multiple watchlists, a
-live mock market feed, a Buy/Sell market-order ticket and a live holdings
-view. Prices are simulated; everything else behaves like a real app —
-persistence survives crashes, money is exact, and the UI stays smooth at
-stress tick rates.
+<p align="center">
+  <img src="assets/images/logo_021.png" alt="021 Trade logo" width="120" />
+</p>
 
-<!-- CI badge after first push
-[![CI](https://github.com/vijaybheda/zerotwoone_trade/actions/workflows/ci.yml/badge.svg)](https://github.com/vijaybheda/zerotwoone_trade/actions/workflows/ci.yml)
--->
+<p align="center">
+  <strong>Watchlists, live mock prices, market orders and holdings — local-first Flutter trading UI</strong>
+</p>
 
-## Walkthrough video
+<p align="center">
+  <a href="https://github.com/vijaybheda/zerotwoone_trade">
+    <img src="https://img.shields.io/badge/GitHub-zerotwoone__trade-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" />
+  </a>
+  <a href="https://drive.google.com/file/d/1N5Rkb6VswkffDCj2pRXoL3NXu-NFupEu/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Walkthrough-Video-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Walkthrough video" />
+  </a>
+</p>
 
-Short end-to-end demo of watchlists, live prices, buy/sell ticket and holdings:
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-3.50-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Version" />
+  <img src="https://img.shields.io/badge/Dart-3.14-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart Version" />
+  <img src="https://img.shields.io/badge/Architecture-Feature--first-4CAF50?style=for-the-badge" alt="Architecture" />
+  <img src="https://img.shields.io/badge/State-BLoC%20%2F%20Cubit-8E24AA?style=for-the-badge" alt="State Management" />
+  <img src="https://img.shields.io/badge/Typography-Manrope-A57D2D?style=for-the-badge" alt="Typography" />
+  <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20macOS-FF6F00?style=for-the-badge" alt="Platforms" />
+</p>
 
-**[021 Trade — assessment walkthrough](https://drive.google.com/file/d/1N5Rkb6VswkffDCj2pRXoL3NXu-NFupEu/view?usp=sharing)**
+---
+
+## Overview
+
+**021 Trade** is a Flutter trading assignment app: multiple watchlists, a continuously updating mock market feed, a Buy/Sell market-order ticket, and a live holdings view with P&L.
+
+Built with **Flutter 3.50** (stable) and a **feature-first** layout (`app` / `core` / `shared` / `features` / `ui`). State uses **BLoC + Cubit**. Portfolio, watchlists and settings stay on-device via checksummed JSON documents. No real backend, no accounts, no ads — `flutter pub get && flutter run` is enough.
+
+| Resource | Link |
+|---|---|
+| **GitHub repository** | [vijaybheda/zerotwoone_trade](https://github.com/vijaybheda/zerotwoone_trade) |
+| **Package / application ID** | `com.zerotwoone.trade` |
+| **Dart package name** | `zerotwoone_trade` |
+| **Walkthrough video** | [Drive — assessment walkthrough](https://drive.google.com/file/d/1N5Rkb6VswkffDCj2pRXoL3NXu-NFupEu/view?usp=sharing) |
+| **Support** | `bhedavijay489@gmail.com` |
+
+Display name is **021 Trade**. Prices are simulated; logos load over HTTPS from this repo’s `assets/logos/`.
+
+---
 
 ## Screenshots
 
-| Watchlist | Create list | Markets | Feed settings |
-|---|---|---|---|
-| <img src="docs/screenshots/watchlist-dark.png" width="180" alt="Watchlist with live prices"> | <img src="docs/screenshots/watchlist-create-dark.png" width="180" alt="New watchlist dialog"> | <img src="docs/screenshots/markets-dark.png" width="180" alt="Markets live overview"> | <img src="docs/screenshots/feed-settings-dark.png" width="180" alt="Feed tick rate settings"> |
+Phone captures live under [`docs/screenshots/`](docs/screenshots/).
 
-| Order ticket | Confirmation | Orders | Holdings |
-|---|---|---|---|
-| <img src="docs/screenshots/ticket-dark.png" width="180" alt="Buy market order ticket"> | <img src="docs/screenshots/order-confirmation-dark.png" width="180" alt="Order executed confirmation"> | <img src="docs/screenshots/orders-dark.png" width="180" alt="Order history"> | <img src="docs/screenshots/holdings-dark.png" width="180" alt="Holdings with live P and L"> |
+| Scene | Preview |
+|---|---|
+| Watchlist — live rows | ![Watchlist](docs/screenshots/watchlist-dark.png) |
+| Create watchlist | ![New watchlist](docs/screenshots/watchlist-create-dark.png) |
+| Markets — indices, movers, list | ![Markets](docs/screenshots/markets-dark.png) |
+| Feed settings — tick rate | ![Feed settings](docs/screenshots/feed-settings-dark.png) |
+| Buy/Sell market ticket | ![Order ticket](docs/screenshots/ticket-dark.png) |
+| Order confirmation | ![Confirmation](docs/screenshots/order-confirmation-dark.png) |
+| Order history | ![Orders](docs/screenshots/orders-dark.png) |
+| Holdings — summary + P&L | ![Holdings](docs/screenshots/holdings-dark.png) |
 
-## Run
+---
 
-```bash
-flutter pub get
-flutter run
+## Feature flow
+
+```
+                    ┌───────────────────────┐
+                    │      Home shell       │
+                    │  Watchlist / Markets  │
+                    │      / Holdings       │
+                    └───────────┬───────────┘
+                                │
+          ┌─────────────────────┼─────────────────────┐
+          ▼                     ▼                     ▼
+   ┌─────────────┐       ┌─────────────┐       ┌─────────────┐
+   │  Watchlist  │       │   Markets   │       │  Holdings   │
+   │ multi-list  │       │ live feed   │       │ live P&L    │
+   └──────┬──────┘       └──────┬──────┘       └──────┬──────┘
+          │ tap row             │ tap row             │ tap row
+          └─────────────────────┼─────────────────────┘
+                                ▼
+                    ┌───────────────────────┐
+                    │   Buy / Sell ticket   │
+                    │  live LTP + validate  │
+                    └───────────┬───────────┘
+                                │ submit
+                                ▼
+                    ┌───────────────────────┐
+                    │  Confirmation + Orders│
+                    │   wallet / holdings   │
+                    └───────────────────────┘
 ```
 
-No extra setup, keys or backend. Tested on Android (Pixel 7a, API 37) and
-macOS; iOS builds from the same code. Flutter stable 3.50 / Dart 3.14.
+### What you get on screen
 
-```bash
-flutter analyze   # very_good_analysis, strict casts/inference/raw types
-```
+| Surface | Behavior |
+|---|---|
+| **Watchlist** | Create / rename / delete lists; add from the 10 stocks; drag reorder; remove; live LTP + change; persists across restarts |
+| **Markets** | Indices, top movers, searchable list of all 10 stocks; flash on tick; same feed as everywhere else |
+| **Feed settings** | 1 / 2 / 5 / 10 / 20 ticks per second per symbol; measured rate chip; pause / resume |
+| **Order ticket** | Buy or Sell, quantity, live LTP and estimated value; balance / holdings checks; droppable submit |
+| **Confirmation** | Executed price, value, balance and holding after fill |
+| **Orders** | History of executed (and rejected) market orders |
+| **Holdings** | Qty, avg cost, LTP, value, P&L; sortable summary; empty state when flat |
+| **Settings** | Theme (system / light / dark), feed controls, licences |
+| **Persistence** | Portfolio, watchlists, settings in `DocumentStore` (checksum + `.bak`) |
+| **Money** | Integer paise + basis points — no floating-point drift in totals |
 
-Release APK: `flutter build apk --release --split-per-abi`.
+**Tradable stocks:** RELIANCE, TCS, INFY, HDFCBANK, ICICIBANK, SBIN, ITC, LT, BHARTIARTL, AXISBANK.  
+NIFTY 50, NIFTY BANK and SENSEX tick on Markets for context only (not tradable).
 
-## What is where
+---
 
-| Feature | Screen | Core logic | Tests |
-|---|---|---|---|
-| Watchlists | `features/watchlist/presentation/views/watchlist_screen.dart` | `WatchlistBloc`, `WatchlistRepository` | `watchlist_bloc_test.dart` |
-| Live prices | `features/markets/presentation/views/markets_screen.dart` | `MockFeedEngine`, `MarketDataRepository`, `MarketBloc` | `mock_feed_engine_test.dart`, `live_quote_price_test.dart` |
-| Buy/Sell ticket | `features/order_ticket/presentation/views/order_ticket_screen.dart` | `OrderTicketBloc`, `PortfolioRepository.placeMarketOrder` | `order_ticket_state_test.dart`, `portfolio_repository_test.dart` |
-| Holdings | `features/holdings/presentation/views/holdings_screen.dart` | `HoldingsBloc` | `holdings_bloc_test.dart` |
-| Order history | `features/orders/presentation/views/orders_screen.dart` | `OrdersCubit` | covered by portfolio tests |
+## Architecture & tech stack
 
-The ten required stocks (RELIANCE, TCS, INFY, HDFCBANK, ICICIBANK, SBIN, ITC,
-LT, BHARTIARTL, AXISBANK) are the only tradable instruments. NIFTY 50, NIFTY
-BANK and SENSEX also tick on the Markets screen for context; they cannot be
-added to watchlists or traded. Reference data lives in
-`assets/data/instruments.json` (ISIN, sector, tick size, previous close,
-52-week range, market cap, logo URL).
-
-## Architecture
-
-```mermaid
-flowchart LR
-  subgraph UI
-    W[Watchlist] --- M[Markets] --- T[Ticket] --- H[Holdings]
-  end
-  subgraph Blocs
-    MB[MarketBloc]
-    WB[WatchlistBloc]
-    TB[OrderTicketBloc]
-    HB[HoldingsBloc]
-  end
-  subgraph Data
-    MDR[MarketDataRepository] --> ENG[MockFeedEngine]
-    PR[PortfolioRepository]
-    WR[WatchlistRepository]
-    DS[(DocumentStore)]
-  end
-  UI --> Blocs
-  MB --> MDR
-  TB --> MDR & PR
-  HB --> MDR & PR
-  WB --> WR
-  PR & WR --> DS
-  PR -. "LTP at submit" .-> MDR
-```
+Feature-first modules with a shared market/portfolio layer. Widgets never subscribe to repositories for live data — blocs and selectors do.
 
 ```
 lib/
-  app/            composition root, home shell, lifecycle
-  core/           money, JSON, storage, theme, navigation, strings
-  shared/         market feed, portfolio, settings (used by several features)
-  features/       watchlist, markets, order_ticket, holdings, orders, settings
-  ui/             design system: atoms → molecules → organisms
+├── main.dart / bootstrap.dart
+├── app/                 # App, home shell, dependencies, tab cubit
+├── core/
+│   ├── constants/       # Config, strings
+│   ├── money/           # Money, basis points, formatter
+│   ├── json/            # Path-aware JSON reader
+│   ├── storage/         # DocumentStore (checksum + backup)
+│   ├── theme/           # Colors, spacing, typography
+│   ├── images/          # Cached logo bootstrap
+│   ├── navigation/      # AppNavigator
+│   └── logging/
+├── gen/                 # FlutterGen assets (Assets.*)
+├── shared/
+│   ├── market/          # Catalog, mock feed, repository, MarketBloc, live rows
+│   ├── portfolio/       # Holdings, orders, PortfolioRepository
+│   └── settings/        # Theme + feed speed
+├── features/
+│   ├── watchlist/
+│   ├── markets/
+│   ├── order_ticket/
+│   ├── orders/
+│   ├── holdings/
+│   └── settings/
+└── ui/                  # Atoms → molecules → organisms
 ```
 
-State management is BLoC throughout. Repositories own data and streams;
-blocs turn them into UI state; widgets never read repositories for anything
-that changes over time.
+### Core technologies
 
-## Realtime behaviour
+| Technology | Purpose | Notes |
+|---|---|---|
+| **Flutter / Dart** | UI | Stable **3.50** / **3.14** |
+| **flutter_bloc** | State | Market, watchlist, ticket, holdings; theme / tabs as Cubits |
+| **equatable** | Value equality | Events, states, models |
+| **rxdart** | Streams | Feed → snapshot conflation |
+| **path_provider + crypto** | Persistence | Atomic JSON docs with SHA-256 envelope |
+| **fast_cached_network_image** | Logos | HTTPS only; monogram fallback |
+| **flutter_svg / lottie / rive** | Chrome + motion | Empty states, loader, order status |
+| **FlutterGen** | Assets | Typed `Assets.*` paths |
+| **very_good_analysis** | Lint | Strict casts / inference / raw types |
 
-- **One feed.** A single `Timer.periodic` drives a pure `MockFeedEngine`.
-  Every screen, the ticket and order execution read the same quotes.
-- **Exact tick rate.** The engine converts elapsed time into ticks with a
-  fractional carry, so 2.5 ticks/s really is 2.5/s; timer drift is absorbed
-  through `timer.tick`. The Live chip shows the *measured* rate.
-- **Realistic prices.** Moves of about ±0.04% snapped to the tick size, kept
-  inside the ±20% circuit band, with a gentle pull back toward the previous
-  close beyond ±3%. OHLC, volume and bid/ask are maintained.
-- **Conflation.** Snapshots to the UI are throttled to one per frame (16 ms,
-  trailing), so a 20 ticks/s × 13 instruments feed (260 ticks/s) still causes
-  at most 60 UI updates a second.
-- **Rebuild isolation.** Each row selects only its own `Quote`
-  (`BlocSelector`). Quotes compare by `(symbol, seq)`, so a tick on RELIANCE
-  rebuilds RELIANCE's price column and nothing else. Rows sit behind
-  `RepaintBoundary`; the avatar and name are outside the selector. A widget
-  test asserts that ticking one symbol never rebuilds another.
-- **Reorder safety.** Rows are keyed by symbol and select by symbol, so a
-  dragged row carries its own binding — no stale prices on the wrong row.
-- **Lifecycle.** The feed pauses when the app is backgrounded and resumes on
-  return (unless the user paused it), and the UI reads the latest snapshot,
-  so prices are never stale. Only the visible tab is built.
+Application ID: `com.zerotwoone.trade`. Version: **1.0.0+1**.
 
-Tick rate: tap the Live chip (or Settings → Feed settings) and choose 1, 2,
-5, 10 or 20 ticks/s per instrument. The choice persists.
+---
 
-## Money
+## Design system
 
-All amounts are integer paise (`Money`), percentages are integer basis points
-(`BasisPoints`, rounded half away from zero). Prices in the catalog are
-decimal strings parsed without floating point. Average cost is derived from
-the exact total cost, so it never drifts; a partial sell removes cost pro
-rata and a full sell removes all of it. Display uses Indian grouping
-(`₹10,00,000.00`) and a true minus sign.
+Tokens live under `lib/core/theme/` and `lib/core/constants/` — widgets should not invent raw colours, gaps or copy.
 
-## Orders
+| Token | Location |
+|---|---|
+| **Colors** | `lib/core/theme/app_colors.dart` — gold accent, zinc surfaces, gain / loss |
+| **Spacing** | `lib/core/theme/app_spacing.dart` |
+| **Type** | `lib/core/theme/app_typography.dart` — **Manrope** UI, **DejaVu Sans Mono** prices |
+| **Strings** | `lib/core/constants/app_strings.dart` |
+| **Assets** | `lib/gen/assets.gen.dart` (generated) |
 
-The ticket validates live — every tick and every portfolio change re-runs
-validation, so "insufficient balance" appears or clears as the price moves.
-Submission is `droppable`, so a double tap can never place two orders. The
-repository executes under a lock at the LTP read *inside* the lock, checks
-funds or holdings again against fresh state, persists, and only then
-publishes. If the price moved between the ticket and execution, the
-confirmation says so. Rejected orders are recorded in history.
+Light, dark and system themes are supported and persisted.
 
-## Persistence and failure handling
+---
 
-`DocumentStore` writes small JSON documents (portfolio, watchlists, settings):
+## Getting started
 
-- an envelope with schema version and SHA-256 checksum detects truncated or
-  edited files;
-- writes go to a temp file, are flushed, then atomically renamed;
-- the last verified copy is kept as `.bak` and used if the primary is bad
-  (the user is told their data was restored);
-- writes to a document are serialised; a failed write never blocks the next.
+### Prerequisites
 
-If an order cannot be saved, nothing changes in memory either and the ticket
-shows an error. Watchlist symbols that are no longer in the catalog are
-dropped on load. Settings → *Simulate corrupted storage* (debug builds only)
-demonstrates backup recovery after a restart.
+- Flutter **stable** on `PATH` (verified: **3.50.1** / Dart **3.14**)
+- Android device or emulator (min SDK **24**) and/or Xcode / macOS
 
-## Security and privacy
+### 1. Clone
 
-- No secrets, keys or accounts. The only network traffic is HTTPS logo
-  downloads; Android forbids cleartext via a network security config, and
-  URLs from data are accepted only if they are `https`.
-- `allowBackup=false` plus data-extraction rules keep portfolio data off cloud
-  backups and device transfers.
-- Debug tooling (bloc error logging, the corruption switch) only runs when
-  `kDebugMode` is true.
+```bash
+git clone https://github.com/vijaybheda/zerotwoone_trade.git
+cd zerotwoone_trade
+```
 
-## Design
+### 2. Dependencies
 
-Colours, type and layout follow the 021 Trade app: warm gold accent, neutral
-zinc surfaces, Manrope for UI text and DejaVu Sans Mono with tabular figures
-for prices so digits never jitter. Light, dark and system themes are
-supported (Settings → Theme, persisted); both palettes are checked for WCAG
-AA contrast in tests. Logos load through `fast_cached_network_image` with a
-progress ring while loading and a coloured monogram if they fail.
+```bash
+flutter pub get
+```
 
-## Trade-offs and next steps
+### 3. Run
 
-- The feed is simulated in-process; a real feed would sit behind the same
-  `MarketDataRepository` interface (WebSocket with reconnection).
-- Orders are market-only and fill fully at LTP; limit orders, partial fills
-  and brokerage charges would extend `PortfolioRepository`.
-- Storage is JSON documents, which suits this size; a large order history
-  would move to SQLite.
+```bash
+flutter run                 # default device
+flutter run -d android
+flutter run -d macos
+```
+
+No API keys or backend setup.
+
+### 4. Quality gates
+
+```bash
+flutter analyze
+dart format .
+```
+
+### 5. Release APK
+
+```bash
+flutter build apk --release --split-per-abi
+```
+
+Regenerate typed assets after adding files under `assets/`:
+
+```bash
+dart run build_runner build
+```
+
+---
+
+## Realtime notes
+
+- **One feed** — `MockFeedEngine` is the single price source for watchlist, markets, ticket and holdings.
+- **Conflation** — UI snapshots throttle to about one per frame so high tick rates stay smooth.
+- **Selective rebuilds** — each row selects its own quote; a tick on RELIANCE does not rebuild TCS.
+- **Lifecycle** — feed pauses in background and resumes with a fresh snapshot (unless user-paused).
+
+---
+
+## Money & orders
+
+Amounts are integer **paise**; percentages are integer **basis points**. Catalog prices parse as decimal strings without `double` math for money. Average cost comes from exact total cost; partial sells prorate; full sells clear the lot.
+
+The ticket re-validates on every tick and portfolio change. Submit uses `droppable` concurrency. Execution locks, reads LTP inside the lock, checks funds/holdings again, persists, then publishes.
+
+---
+
+## Operator
+
+**Vijay Bheda**  
+Support: bhedavijay489@gmail.com  
+Repository: https://github.com/vijaybheda/zerotwoone_trade
+
+---
 
 ## Credits
 
-Manrope (SIL OFL) and DejaVu Sans Mono (Bitstream Vera licence) are bundled;
-licences are in `assets/fonts/` and shown under Settings → Open-source
-licences. 021 brand assets belong to 021 Trade. Prices are simulated.
+Manrope (SIL OFL) and DejaVu Sans Mono (Bitstream Vera) are bundled under `assets/licenses/` and listed in Settings → Open-source licences. 021 brand mark belongs to 021 Trade. Market prices in this app are simulated.
