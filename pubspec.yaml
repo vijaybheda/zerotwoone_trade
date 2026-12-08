@@ -24,3 +24,29 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/images/
+    - assets/illustrations/
+    - assets/animations/lottie/
+    - assets/animations/rive/
+    - assets/fonts/LICENSE-Manrope.txt
+    - assets/fonts/LICENSE-DejaVu.txt
+  fonts:
+    - family: AppSans
+      fonts:
+        - asset: assets/fonts/Manrope-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Manrope-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Manrope-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Manrope-Bold.ttf
+          weight: 700
+    - family: TickerMono
+      fonts:
+        - asset: assets/fonts/DejaVuSansMono.ttf
+          weight: 400
+        - asset: assets/fonts/DejaVuSansMono-Bold.ttf
+          weight: 700
