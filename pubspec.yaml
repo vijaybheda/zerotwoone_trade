@@ -17,6 +17,8 @@ dependencies:
 
   path_provider: ^2.1.5
 
+  lucide_icons_flutter: ^4.0.5
+
 dev_dependencies:
   very_good_analysis: ^10.0.0
   flutter_launcher_icons: ^0.14.4
