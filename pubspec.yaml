@@ -23,6 +23,8 @@ dependencies:
 
   flutter_svg: ^2.0.17
 
+  rxdart: ^0.28.0
+
 dev_dependencies:
   very_good_analysis: ^10.0.0
   flutter_launcher_icons: ^0.14.4
