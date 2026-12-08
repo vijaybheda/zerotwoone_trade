@@ -1,7 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/app/home_tab_cubit.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
 import 'package:zerotwoone_trade/core/storage/load_notice.dart';
@@ -13,6 +12,7 @@ import 'package:zerotwoone_trade/features/settings/presentation/views/settings_s
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_bloc.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_event.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/views/watchlist_screen.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/shared/market/bloc/market_bloc.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/market_data_repository.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
@@ -85,8 +85,7 @@ class _HomeShellState extends State<HomeShell> {
           titleSpacing: AppSpacing.lg,
           title: Row(
             children: [
-              Image.asset(
-                AppAssets.logo,
+              Assets.images.logo021.image(
                 width: 28,
                 height: 28,
                 semanticLabel: AppStrings.appName,

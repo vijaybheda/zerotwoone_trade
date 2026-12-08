@@ -8,9 +8,9 @@ import 'package:rive/rive.dart' as rive;
 import 'package:zerotwoone_trade/app/app.dart';
 import 'package:zerotwoone_trade/app/app_bloc_observer.dart';
 import 'package:zerotwoone_trade/app/app_dependencies.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/images/image_cache_service.dart';
 import 'package:zerotwoone_trade/core/logging/app_logger.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_status_animation.dart';
 
 Future<void> bootstrap() async {
@@ -48,8 +48,8 @@ Future<bool> _initRive() async {
 }
 
 Stream<LicenseEntry> _bundledLicenses() async* {
-  final manrope = await rootBundle.loadString(AppAssets.manropeLicense);
+  final manrope = await rootBundle.loadString(Assets.licenses.manrope);
   yield LicenseEntryWithLineBreaks(['Manrope'], manrope);
-  final dejaVu = await rootBundle.loadString(AppAssets.dejaVuLicense);
+  final dejaVu = await rootBundle.loadString(Assets.licenses.dejavu);
   yield LicenseEntryWithLineBreaks(['DejaVu Sans Mono'], dejaVu);
 }

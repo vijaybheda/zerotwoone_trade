@@ -1,8 +1,8 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_illustration.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_loader.dart';
 
@@ -16,13 +16,13 @@ class StateView extends StatelessWidget {
       actionLabel = null,
       onAction = null;
 
-  const StateView.error({
+  StateView.error({
     required String this.title,
     required VoidCallback this.onAction,
     this.message,
     super.key,
   }) : _kind = _Kind.error,
-       illustration = AppAssets.notFound,
+       illustration = Assets.illustrations.ghost.path,
        actionLabel = AppStrings.retry;
 
   const StateView.empty({

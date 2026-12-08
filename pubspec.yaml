@@ -25,9 +25,19 @@ dependencies:
   rxdart: ^0.28.0
 
 dev_dependencies:
+  build_runner: ^2.10.4
+  flutter_gen_runner: ^5.15.1
   flutter_launcher_icons: ^0.14.4
   flutter_native_splash: ^2.4.8
   very_good_analysis: ^10.0.0
+
+flutter_gen:
+  output: lib/gen/
+  line_length: 80
+  integrations:
+    flutter_svg: true
+    rive: true
+    lottie: true
 
 flutter:
   uses-material-design: true
@@ -37,8 +47,7 @@ flutter:
     - assets/illustrations/
     - assets/animations/lottie/
     - assets/animations/rive/
-    - assets/fonts/LICENSE-Manrope.txt
-    - assets/fonts/LICENSE-DejaVu.txt
+    - assets/licenses/
   fonts:
     - family: AppSans
       fonts:

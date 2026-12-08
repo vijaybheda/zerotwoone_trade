@@ -2,7 +2,6 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/app/home_tab_cubit.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
@@ -11,6 +10,7 @@ import 'package:zerotwoone_trade/features/holdings/presentation/bloc/holdings_st
 import 'package:zerotwoone_trade/features/holdings/presentation/widgets/holding_row.dart';
 import 'package:zerotwoone_trade/features/holdings/presentation/widgets/holdings_summary_card.dart';
 import 'package:zerotwoone_trade/features/order_ticket/presentation/views/order_ticket_screen.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/market_data_repository.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
 import 'package:zerotwoone_trade/ui/molecules/page_header.dart';
@@ -135,7 +135,7 @@ class _Empty extends StatelessWidget {
           child: StateView.empty(
             title: AppStrings.emptyHoldingsTitle,
             message: AppStrings.emptyHoldingsMessage,
-            illustration: AppAssets.wallet,
+            illustration: Assets.illustrations.piggyBank.path,
             actionLabel: AppStrings.browseMarkets,
             onAction: onBrowse,
           ),

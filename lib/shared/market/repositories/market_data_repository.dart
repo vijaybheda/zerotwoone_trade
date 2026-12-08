@@ -4,9 +4,9 @@ import 'dart:math';
 
 import 'package:flutter/services.dart';
 import 'package:rxdart/rxdart.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/json/json_reader.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument_catalog.dart';
 import 'package:zerotwoone_trade/shared/market/models/market_snapshot.dart';
 import 'package:zerotwoone_trade/shared/market/models/quote.dart';
@@ -89,7 +89,7 @@ class MarketDataRepository implements PriceSource {
     if (existing != null) return existing;
     final InstrumentCatalog catalog;
     try {
-      final raw = await _bundle.loadString(AppAssets.instruments);
+      final raw = await _bundle.loadString(Assets.data.instruments);
       catalog = InstrumentCatalog.fromJson(JsonReader(jsonDecode(raw)));
     } on Object catch (error) {
       throw CatalogLoadFailure(error);

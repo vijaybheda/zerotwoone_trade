@@ -1,6 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
@@ -9,6 +8,7 @@ import 'package:zerotwoone_trade/features/markets/presentation/widgets/markets_n
 import 'package:zerotwoone_trade/features/markets/presentation/widgets/movers_strip.dart';
 import 'package:zerotwoone_trade/features/order_ticket/presentation/views/order_ticket_screen.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/widgets/watchlist_toggle_button.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/shared/market/bloc/market_bloc.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument_catalog.dart';
@@ -109,12 +109,12 @@ class _MarketsBodyState extends State<_MarketsBody> {
         ] else
           const SliverToBoxAdapter(child: SizedBox(height: AppSpacing.sm)),
         if (stocks.isEmpty)
-          const SliverFillRemaining(
+          SliverFillRemaining(
             hasScrollBody: false,
             child: StateView.empty(
               title: AppStrings.noSearchResults,
               message: AppStrings.noSearchResultsHint,
-              illustration: AppAssets.notFound,
+              illustration: Assets.illustrations.ghost.path,
             ),
           )
         else

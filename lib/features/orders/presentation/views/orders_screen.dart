@@ -1,10 +1,10 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
 import 'package:zerotwoone_trade/features/orders/presentation/cubit/orders_cubit.dart';
 import 'package:zerotwoone_trade/features/orders/presentation/widgets/order_row.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/market_data_repository.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
 import 'package:zerotwoone_trade/shared/portfolio/repositories/portfolio_repository.dart';
@@ -39,10 +39,10 @@ class OrdersScreen extends StatelessWidget {
               child: BlocBuilder<OrdersCubit, List<Order>>(
                 builder: (context, orders) {
                   if (orders.isEmpty) {
-                    return const StateView.empty(
+                    return StateView.empty(
                       title: AppStrings.emptyOrdersTitle,
                       message: AppStrings.emptyOrdersMessage,
-                      illustration: AppAssets.emptyOrders,
+                      illustration: Assets.illustrations.emptyOps.path,
                     );
                   }
                   final catalog = context

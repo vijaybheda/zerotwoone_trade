@@ -1,7 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/images/image_cache_service.dart';
@@ -9,6 +8,7 @@ import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/features/markets/presentation/widgets/feed_settings_sheet.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/shared/portfolio/repositories/portfolio_repository.dart';
 import 'package:zerotwoone_trade/shared/settings/theme_cubit.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
@@ -146,7 +146,7 @@ class SettingsScreen extends StatelessWidget {
                   applicationVersion: AppConfig.appVersion,
                   applicationIcon: Padding(
                     padding: const EdgeInsets.all(AppSpacing.md),
-                    child: Image.asset(AppAssets.logo, width: 48, height: 48),
+                    child: Assets.images.logo021.image(width: 48, height: 48),
                   ),
                 ),
               ),

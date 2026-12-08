@@ -2,7 +2,6 @@ import 'dart:async';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
@@ -15,6 +14,7 @@ import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_event.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_state.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/widgets/stock_picker_sheet.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/market_data_repository.dart';
 import 'package:zerotwoone_trade/shared/market/widgets/live_quote_row.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
@@ -259,7 +259,7 @@ class _SymbolList extends StatelessWidget {
           return StateView.empty(
             title: AppStrings.emptyWatchlistTitle,
             message: AppStrings.emptyWatchlistMessage,
-            illustration: AppAssets.emptyWatchlist,
+            illustration: Assets.illustrations.closedBox.path,
             actionLabel: AppStrings.addStocks,
             onAction: () => _addStocks(context, list),
           );

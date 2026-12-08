@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
+import 'package:zerotwoone_trade/gen/assets.gen.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument_catalog.dart';
 import 'package:zerotwoone_trade/ui/molecules/instrument_avatar.dart';
 import 'package:zerotwoone_trade/ui/molecules/primary_button.dart';
@@ -81,10 +81,10 @@ class _StockPickerState extends State<_StockPicker> {
           ),
           Expanded(
             child: results.isEmpty
-                ? const StateView.empty(
+                ? StateView.empty(
                     title: AppStrings.noSearchResults,
                     message: AppStrings.noSearchResultsHint,
-                    illustration: AppAssets.notFound,
+                    illustration: Assets.illustrations.ghost.path,
                   )
                 : ListView.builder(
                     controller: controller,
