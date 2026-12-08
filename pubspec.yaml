@@ -19,6 +19,8 @@ dependencies:
 
   lucide_icons_flutter: ^4.0.5
 
+  fast_cached_network_image: ^1.3.3+5
+
 dev_dependencies:
   very_good_analysis: ^10.0.0
   flutter_launcher_icons: ^0.14.4
