@@ -10,6 +10,22 @@ stress tick rates.
 [![CI](https://github.com/vijaybheda/zerotwoone_trade/actions/workflows/ci.yml/badge.svg)](https://github.com/vijaybheda/zerotwoone_trade/actions/workflows/ci.yml)
 -->
 
+## Walkthrough video
+
+Short end-to-end demo of watchlists, live prices, buy/sell ticket and holdings:
+
+**[021 Trade — assessment walkthrough](https://drive.google.com/file/d/1N5Rkb6VswkffDCj2pRXoL3NXu-NFupEu/view?usp=sharing)**
+
+## Screenshots
+
+| Watchlist | Create list | Markets | Feed settings |
+|---|---|---|---|
+| <img src="docs/screenshots/watchlist-dark.png" width="180" alt="Watchlist with live prices"> | <img src="docs/screenshots/watchlist-create-dark.png" width="180" alt="New watchlist dialog"> | <img src="docs/screenshots/markets-dark.png" width="180" alt="Markets live overview"> | <img src="docs/screenshots/feed-settings-dark.png" width="180" alt="Feed tick rate settings"> |
+
+| Order ticket | Confirmation | Orders | Holdings |
+|---|---|---|---|
+| <img src="docs/screenshots/ticket-dark.png" width="180" alt="Buy market order ticket"> | <img src="docs/screenshots/order-confirmation-dark.png" width="180" alt="Order executed confirmation"> | <img src="docs/screenshots/orders-dark.png" width="180" alt="Order history"> | <img src="docs/screenshots/holdings-dark.png" width="180" alt="Holdings with live P and L"> |
+
 ## Run
 
 ```bash
@@ -22,7 +38,6 @@ macOS; iOS builds from the same code. Flutter stable 3.50 / Dart 3.14.
 
 ```bash
 flutter analyze   # very_good_analysis, strict casts/inference/raw types
-flutter analyze    # strict lints
 ```
 
 Release APK: `flutter build apk --release --split-per-abi`.
