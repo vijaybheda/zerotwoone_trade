@@ -25,6 +25,12 @@ dependencies:
 
   rxdart: ^0.28.0
 
+  bloc: ^9.0.0
+
+  bloc_concurrency: ^0.3.0
+
+  flutter_bloc: ^9.1.1
+
 dev_dependencies:
   very_good_analysis: ^10.0.0
   flutter_launcher_icons: ^0.14.4
