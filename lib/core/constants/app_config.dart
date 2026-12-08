@@ -12,7 +12,7 @@ abstract final class AppConfig {
 
   static const Duration feedInterval = Duration(milliseconds: 50);
   static const Duration snapshotThrottle = Duration(milliseconds: 16);
-  static const double defaultTicksPerSecond = 2;
+  static const double defaultTicksPerSecond = 1;
   static const List<double> tickRateOptions = [1, 2, 5, 10, 20];
 
   /// Prices are clamped to ±20% of the previous close (exchange circuit band).
