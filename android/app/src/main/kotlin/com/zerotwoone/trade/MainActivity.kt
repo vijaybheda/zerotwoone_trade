@@ -1,4 +1,4 @@
-package com.zerotwoone.trade.zerotwoone_trade
+package com.zerotwoone.trade
 
 import io.flutter.embedding.android.FlutterActivity
 
