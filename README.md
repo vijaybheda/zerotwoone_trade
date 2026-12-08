@@ -12,8 +12,8 @@
   <a href="https://github.com/vijaybheda/zerotwoone_trade">
     <img src="https://img.shields.io/badge/GitHub-zerotwoone__trade-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" />
   </a>
-  <a href="https://drive.google.com/file/d/1N5Rkb6VswkffDCj2pRXoL3NXu-NFupEu/view?usp=sharing">
-    <img src="https://img.shields.io/badge/Walkthrough-Video-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Walkthrough video" />
+  <a href="#walkthrough-video">
+    <img src="https://img.shields.io/badge/Walkthrough-Video-EA4335?style=for-the-badge" alt="Walkthrough video" />
   </a>
 </p>
 
@@ -39,27 +39,41 @@ Built with **Flutter 3.50** (stable) and a **feature-first** layout (`app` / `co
 | **GitHub repository** | [vijaybheda/zerotwoone_trade](https://github.com/vijaybheda/zerotwoone_trade) |
 | **Package / application ID** | `com.zerotwoone.trade` |
 | **Dart package name** | `zerotwoone_trade` |
-| **Walkthrough video** | [Drive — assessment walkthrough](https://drive.google.com/file/d/1N5Rkb6VswkffDCj2pRXoL3NXu-NFupEu/view?usp=sharing) |
+| **Walkthrough video** | Embedded below · [`docs/walkthrough.mp4`](docs/walkthrough.mp4) · [full-quality Drive copy](https://drive.google.com/file/d/1N5Rkb6VswkffDCj2pRXoL3NXu-NFupEu/view?usp=sharing) |
 | **Support** | `bhedavijay489@gmail.com` |
 
 Display name is **021 Trade**. Prices are simulated; logos load over HTTPS from this repo’s `assets/logos/`.
 
 ---
 
+## Walkthrough video
+
+End-to-end demo of watchlists, live prices, buy/sell ticket and holdings (dark first, then light).
+
+https://github.com/vijaybheda/zerotwoone_trade/raw/main/docs/walkthrough.mp4
+
+<video src="https://github.com/vijaybheda/zerotwoone_trade/raw/main/docs/walkthrough.mp4" controls width="360" playsinline>
+  <a href="docs/walkthrough.mp4">Download the walkthrough (MP4)</a>
+</video>
+
+If the player does not appear on your viewer, open [`docs/walkthrough.mp4`](docs/walkthrough.mp4) directly or use the [Drive original](https://drive.google.com/file/d/1N5Rkb6VswkffDCj2pRXoL3NXu-NFupEu/view?usp=sharing).
+
+---
+
 ## Screenshots
 
-Phone captures live under [`docs/screenshots/`](docs/screenshots/).
+Phone captures under [`docs/screenshots/`](docs/screenshots/) — dark and light side by side.
 
-| Scene | Preview |
-|---|---|
-| Watchlist — live rows | ![Watchlist](docs/screenshots/watchlist-dark.png) |
-| Create watchlist | ![New watchlist](docs/screenshots/watchlist-create-dark.png) |
-| Markets — indices, movers, list | ![Markets](docs/screenshots/markets-dark.png) |
-| Feed settings — tick rate | ![Feed settings](docs/screenshots/feed-settings-dark.png) |
-| Buy/Sell market ticket | ![Order ticket](docs/screenshots/ticket-dark.png) |
-| Order confirmation | ![Confirmation](docs/screenshots/order-confirmation-dark.png) |
-| Order history | ![Orders](docs/screenshots/orders-dark.png) |
-| Holdings — summary + P&L | ![Holdings](docs/screenshots/holdings-dark.png) |
+| Scene | Dark | Light |
+|---|:---:|:---:|
+| Watchlist — live rows | <img src="docs/screenshots/watchlist-dark.png" width="180" alt="Watchlist dark"> | <img src="docs/screenshots/watchlist-light.png" width="180" alt="Watchlist light"> |
+| Create watchlist | <img src="docs/screenshots/watchlist-create-dark.png" width="180" alt="Create watchlist dark"> | <img src="docs/screenshots/watchlist-create-light.png" width="180" alt="Create watchlist light"> |
+| Markets — indices, movers, list | <img src="docs/screenshots/markets-dark.png" width="180" alt="Markets dark"> | <img src="docs/screenshots/markets-light.png" width="180" alt="Markets light"> |
+| Feed settings — tick rate | <img src="docs/screenshots/feed-settings-dark.png" width="180" alt="Feed settings dark"> | <img src="docs/screenshots/feed-settings-light.png" width="180" alt="Feed settings light"> |
+| Buy/Sell market ticket | <img src="docs/screenshots/ticket-dark.png" width="180" alt="Ticket dark"> | <img src="docs/screenshots/ticket-light.png" width="180" alt="Ticket light"> |
+| Order confirmation | <img src="docs/screenshots/order-confirmation-dark.png" width="180" alt="Confirmation dark"> | <img src="docs/screenshots/order-confirmation-light.png" width="180" alt="Confirmation light"> |
+| Order history | <img src="docs/screenshots/orders-dark.png" width="180" alt="Orders dark"> | <img src="docs/screenshots/orders-light.png" width="180" alt="Orders light"> |
+| Holdings — summary + P&L | <img src="docs/screenshots/holdings-dark.png" width="180" alt="Holdings dark"> | <img src="docs/screenshots/holdings-light.png" width="180" alt="Holdings light"> |
 
 ---
 
