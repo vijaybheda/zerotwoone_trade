@@ -1,9 +1,9 @@
+import 'package:equatable/equatable.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/json/json_reader.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/holding.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
-import 'package:equatable/equatable.dart';
 
 /// Wallet, holdings and order history, persisted as one document so they can
 /// never disagree with each other after a crash.

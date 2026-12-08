@@ -1,3 +1,5 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
@@ -15,8 +17,6 @@ import 'package:zerotwoone_trade/ui/molecules/page_header.dart';
 import 'package:zerotwoone_trade/ui/molecules/search_field.dart';
 import 'package:zerotwoone_trade/ui/molecules/section_label.dart';
 import 'package:zerotwoone_trade/ui/organisms/state_view.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Live prices for every instrument: indices, movers and the full list.
 class MarketsScreen extends StatelessWidget {

@@ -1,7 +1,7 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument.dart';
 import 'package:zerotwoone_trade/shared/market/widgets/live_quote_price.dart';
 import 'package:zerotwoone_trade/ui/organisms/quote_row.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// A [QuoteRow] wired to the live feed. The row itself is static; only the
 /// price column listens to the market, and each row paints on its own layer.

@@ -1,7 +1,7 @@
-import 'package:zerotwoone_trade/core/constants/app_config.dart';
-import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 import 'package:fast_cached_network_image/fast_cached_network_image.dart';
 import 'package:path_provider/path_provider.dart';
+import 'package:zerotwoone_trade/core/constants/app_config.dart';
+import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 
 /// Owns the on-disk logo cache. The only file besides `AppNetworkImage` that
 /// knows which caching package is used.

@@ -1,3 +1,5 @@
+import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/money/money_formatter.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
@@ -7,8 +9,6 @@ import 'package:zerotwoone_trade/features/orders/presentation/views/order_reject
 import 'package:zerotwoone_trade/shared/market/models/instrument.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
 import 'package:zerotwoone_trade/ui/molecules/instrument_avatar.dart';
-import 'package:intl/intl.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// One historical order. Static: orders never change after placement.
 class OrderRow extends StatelessWidget {

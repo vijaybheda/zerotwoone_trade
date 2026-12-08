@@ -1,6 +1,6 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Horizontally scrolling text tabs with a 2 px underline on the active one
 /// (`Stocks · F&O · Mutual Funds` on the reference home screen).

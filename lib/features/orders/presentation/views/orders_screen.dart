@@ -1,3 +1,5 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
@@ -9,8 +11,6 @@ import 'package:zerotwoone_trade/shared/portfolio/repositories/portfolio_reposit
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
 import 'package:zerotwoone_trade/ui/molecules/page_header.dart';
 import 'package:zerotwoone_trade/ui/organisms/state_view.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Order history, newest first, including rejected orders.
 class OrdersScreen extends StatelessWidget {

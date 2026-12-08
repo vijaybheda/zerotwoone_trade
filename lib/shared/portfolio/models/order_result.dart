@@ -1,6 +1,6 @@
+import 'package:equatable/equatable.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
-import 'package:equatable/equatable.dart';
 
 class PlaceOrderRequest extends Equatable {
   const PlaceOrderRequest({

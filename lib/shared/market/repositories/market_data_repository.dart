@@ -2,6 +2,8 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:flutter/services.dart';
+import 'package:rxdart/rxdart.dart';
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/json/json_reader.dart';
@@ -10,8 +12,6 @@ import 'package:zerotwoone_trade/shared/market/models/market_snapshot.dart';
 import 'package:zerotwoone_trade/shared/market/models/quote.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/mock_feed_engine.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/price_source.dart';
-import 'package:flutter/services.dart';
-import 'package:rxdart/rxdart.dart';
 
 /// Raised when the bundled instrument catalog cannot be read.
 class CatalogLoadFailure implements Exception {

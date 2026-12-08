@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:bloc/bloc.dart';
 import 'package:zerotwoone_trade/core/money/basis_points.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
 import 'package:zerotwoone_trade/features/holdings/presentation/bloc/holdings_state.dart';
@@ -7,7 +8,6 @@ import 'package:zerotwoone_trade/shared/market/models/market_snapshot.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/market_data_repository.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/portfolio.dart';
 import 'package:zerotwoone_trade/shared/portfolio/repositories/portfolio_repository.dart';
-import 'package:bloc/bloc.dart';
 
 sealed class HoldingsEvent {
   const HoldingsEvent();

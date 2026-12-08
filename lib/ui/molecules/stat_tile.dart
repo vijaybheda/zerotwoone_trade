@@ -1,5 +1,5 @@
-import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 
 /// Label over a value; the value is any widget (price, change, text).
 class StatTile extends StatelessWidget {

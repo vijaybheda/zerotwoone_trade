@@ -1,3 +1,5 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/money/money_formatter.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
@@ -9,8 +11,6 @@ import 'package:zerotwoone_trade/features/order_ticket/presentation/widgets/tick
 import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
 import 'package:zerotwoone_trade/ui/molecules/stat_tile.dart';
 import 'package:zerotwoone_trade/ui/molecules/surface_card.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Live price, estimated value and the relevant balance, plus any order
 /// level problem (insufficient balance or shares). Updates on every tick.

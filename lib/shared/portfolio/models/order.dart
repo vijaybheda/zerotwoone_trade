@@ -1,6 +1,6 @@
+import 'package:equatable/equatable.dart';
 import 'package:zerotwoone_trade/core/json/json_reader.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
-import 'package:equatable/equatable.dart';
 
 enum OrderSide { buy, sell }
 

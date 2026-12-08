@@ -1,6 +1,6 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Asks for confirmation; resolves `true` only on an explicit confirm.
 Future<bool> showConfirmDialog(

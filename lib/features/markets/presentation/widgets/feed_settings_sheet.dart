@@ -1,3 +1,5 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
@@ -8,8 +10,6 @@ import 'package:zerotwoone_trade/shared/market/models/market_snapshot.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
 import 'package:zerotwoone_trade/ui/atoms/live_dot.dart';
 import 'package:zerotwoone_trade/ui/molecules/segmented_toggle.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 typedef _FeedView = ({FeedConfig config, double measured, int symbols});
 

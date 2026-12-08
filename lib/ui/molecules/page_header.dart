@@ -1,7 +1,7 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/core/theme/app_typography.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Eyebrow, headline and optional subtitle, as on the 021 reference screens:
 /// `FEE TRANSPARENCY` / **Charges some apps bury** / muted line.

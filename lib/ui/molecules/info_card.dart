@@ -1,8 +1,8 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
 import 'package:zerotwoone_trade/ui/molecules/surface_card.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Grey explainer card: optional title and a short paragraph.
 class InfoCard extends StatelessWidget {

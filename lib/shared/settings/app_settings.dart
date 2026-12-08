@@ -1,7 +1,7 @@
-import 'package:zerotwoone_trade/core/constants/app_config.dart';
-import 'package:zerotwoone_trade/core/json/json_reader.dart';
 import 'package:equatable/equatable.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:zerotwoone_trade/core/constants/app_config.dart';
+import 'package:zerotwoone_trade/core/json/json_reader.dart';
 
 class AppSettings extends Equatable {
   const AppSettings({

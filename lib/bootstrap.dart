@@ -1,5 +1,10 @@
 import 'dart:async';
 
+import 'package:bloc/bloc.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:rive/rive.dart' as rive;
 import 'package:zerotwoone_trade/app/app.dart';
 import 'package:zerotwoone_trade/app/app_bloc_observer.dart';
 import 'package:zerotwoone_trade/app/app_dependencies.dart';
@@ -7,11 +12,6 @@ import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/images/image_cache_service.dart';
 import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_status_animation.dart';
-import 'package:bloc/bloc.dart';
-import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
-import 'package:material_ui/material_ui.dart';
-import 'package:rive/rive.dart' as rive;
 
 Future<void> bootstrap() async {
   WidgetsFlutterBinding.ensureInitialized();

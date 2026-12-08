@@ -1,3 +1,6 @@
+import 'package:flutter/services.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
@@ -5,9 +8,6 @@ import 'package:zerotwoone_trade/core/theme/app_typography.dart';
 import 'package:zerotwoone_trade/features/order_ticket/presentation/bloc/order_ticket_bloc.dart';
 import 'package:zerotwoone_trade/features/order_ticket/presentation/bloc/order_ticket_state.dart';
 import 'package:zerotwoone_trade/features/order_ticket/presentation/widgets/ticket_issue_text.dart';
-import 'package:flutter/services.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Whole-number quantity input. Owns its controller and focus node.
 class QuantityField extends StatefulWidget {

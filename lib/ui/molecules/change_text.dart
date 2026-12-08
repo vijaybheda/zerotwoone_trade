@@ -1,9 +1,9 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/money/basis_points.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
 import 'package:zerotwoone_trade/core/money/money_formatter.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_typography.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Signed change in gain/loss colour: `+12.35 (+0.42%)` or `−0.40%`.
 class ChangeText extends StatelessWidget {

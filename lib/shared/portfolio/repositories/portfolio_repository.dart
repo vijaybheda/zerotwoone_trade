@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:math';
 
+import 'package:rxdart/rxdart.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/json/json_reader.dart';
 import 'package:zerotwoone_trade/core/logging/app_logger.dart';
@@ -12,7 +13,6 @@ import 'package:zerotwoone_trade/shared/portfolio/models/holding.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order_result.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/portfolio.dart';
-import 'package:rxdart/rxdart.dart';
 
 /// Owns the wallet, holdings and order history.
 ///

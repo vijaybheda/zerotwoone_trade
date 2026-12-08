@@ -1,3 +1,5 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/money/money_formatter.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
@@ -8,8 +10,6 @@ import 'package:zerotwoone_trade/features/holdings/presentation/bloc/holdings_st
 import 'package:zerotwoone_trade/ui/molecules/change_text.dart';
 import 'package:zerotwoone_trade/ui/molecules/stat_tile.dart';
 import 'package:zerotwoone_trade/ui/molecules/surface_card.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Portfolio totals. Rebuilds only when the summary values change.
 class HoldingsSummaryCard extends StatelessWidget {

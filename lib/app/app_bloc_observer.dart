@@ -1,5 +1,5 @@
-import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 import 'package:bloc/bloc.dart';
+import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 
 /// Debug-only: logs bloc errors. Transitions are not logged because the
 /// market bloc emits up to 60 states a second.

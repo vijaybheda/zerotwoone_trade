@@ -1,6 +1,6 @@
-import 'package:zerotwoone_trade/shared/settings/settings_repository.dart';
 import 'package:bloc/bloc.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:zerotwoone_trade/shared/settings/settings_repository.dart';
 
 /// Light, dark or follow-the-system, persisted across launches.
 class ThemeCubit extends Cubit<ThemeMode> {

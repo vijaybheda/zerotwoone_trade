@@ -1,3 +1,4 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
@@ -8,7 +9,6 @@ import 'package:zerotwoone_trade/ui/molecules/instrument_avatar.dart';
 import 'package:zerotwoone_trade/ui/molecules/primary_button.dart';
 import 'package:zerotwoone_trade/ui/molecules/search_field.dart';
 import 'package:zerotwoone_trade/ui/organisms/state_view.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Multi-select stock search. Returns the chosen symbols in tap order, or
 /// `null` if dismissed. Stocks already in the list show as checked and fixed.

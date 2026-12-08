@@ -1,9 +1,9 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
 import 'package:zerotwoone_trade/ui/molecules/icon_tile.dart';
 import 'package:zerotwoone_trade/ui/molecules/section_label.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Grouped list section from the reference "in-house tools" screen: an
 /// uppercase label above a white rounded card of tiles split by hairlines.

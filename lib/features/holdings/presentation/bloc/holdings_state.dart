@@ -1,8 +1,8 @@
+import 'package:equatable/equatable.dart';
 import 'package:zerotwoone_trade/core/money/basis_points.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument.dart';
 import 'package:zerotwoone_trade/shared/market/models/quote.dart';
-import 'package:equatable/equatable.dart';
 
 enum HoldingsSort { pnl, value, name }
 

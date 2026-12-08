@@ -1,3 +1,6 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/shared/market/bloc/market_bloc.dart';
@@ -7,9 +10,6 @@ import 'package:zerotwoone_trade/shared/market/widgets/live_quote_price.dart';
 import 'package:zerotwoone_trade/ui/molecules/instrument_avatar.dart';
 import 'package:zerotwoone_trade/ui/molecules/section_label.dart';
 import 'package:zerotwoone_trade/ui/molecules/surface_card.dart';
-import 'package:flutter/foundation.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 enum MoverKind { gainers, losers }
 

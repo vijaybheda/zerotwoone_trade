@@ -1,5 +1,5 @@
-import 'package:zerotwoone_trade/core/json/json_reader.dart';
 import 'package:equatable/equatable.dart';
+import 'package:zerotwoone_trade/core/json/json_reader.dart';
 
 class Watchlist extends Equatable {
   const Watchlist({

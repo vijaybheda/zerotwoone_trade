@@ -1,7 +1,7 @@
-import 'package:zerotwoone_trade/core/constants/app_assets.dart';
-import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:lottie/lottie.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:zerotwoone_trade/core/constants/app_assets.dart';
+import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 
 /// Full-screen first-load indicator. Never used per row or per tick.
 class AppLoader extends StatelessWidget {

@@ -1,7 +1,7 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Pill search box. Owns its controller and focus node and disposes them.
 class SearchField extends StatefulWidget {

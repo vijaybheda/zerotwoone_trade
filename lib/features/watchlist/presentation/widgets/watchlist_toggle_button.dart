@@ -1,11 +1,11 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_bloc.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_event.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_state.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 typedef _Membership = ({String id, String name, bool contains});
 

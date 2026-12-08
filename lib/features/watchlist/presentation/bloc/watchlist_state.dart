@@ -1,5 +1,5 @@
-import 'package:zerotwoone_trade/features/watchlist/models/watchlist.dart';
 import 'package:equatable/equatable.dart';
+import 'package:zerotwoone_trade/features/watchlist/models/watchlist.dart';
 
 enum WatchlistNotice {
   restoredFromBackup,

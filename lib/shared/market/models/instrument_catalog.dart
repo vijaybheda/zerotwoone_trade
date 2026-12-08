@@ -1,7 +1,7 @@
+import 'package:equatable/equatable.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/json/json_reader.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument.dart';
-import 'package:equatable/equatable.dart';
 
 /// The immutable universe of instruments, in display order.
 class InstrumentCatalog extends Equatable {

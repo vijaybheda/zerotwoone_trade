@@ -1,10 +1,10 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
 import 'package:zerotwoone_trade/core/money/money_formatter.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/core/theme/app_typography.dart';
 import 'package:zerotwoone_trade/shared/market/models/quote.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// A live price in the monospaced ticker face that briefly flashes green or
 /// red when [seq] changes. The flash animates only a background colour; the

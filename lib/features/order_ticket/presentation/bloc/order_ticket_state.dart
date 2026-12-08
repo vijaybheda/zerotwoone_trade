@@ -1,10 +1,10 @@
+import 'package:equatable/equatable.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
 import 'package:zerotwoone_trade/core/money/quantity.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument.dart';
 import 'package:zerotwoone_trade/shared/market/models/quote.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order_result.dart';
-import 'package:equatable/equatable.dart';
 
 /// Why the ticket cannot be submitted right now.
 enum TicketIssue {

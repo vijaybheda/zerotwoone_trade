@@ -1,8 +1,8 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:rive/rive.dart' as rive;
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
-import 'package:material_ui/material_ui.dart';
-import 'package:rive/rive.dart' as rive;
 
 enum StatusAnimation { pending, success, failure }
 

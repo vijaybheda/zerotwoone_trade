@@ -1,3 +1,5 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/app/home_tab_cubit.dart';
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
@@ -15,8 +17,6 @@ import 'package:zerotwoone_trade/shared/market/bloc/market_bloc.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/market_data_repository.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
 import 'package:zerotwoone_trade/ui/organisms/state_view.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Top bar, bottom navigation and app lifecycle handling.
 ///

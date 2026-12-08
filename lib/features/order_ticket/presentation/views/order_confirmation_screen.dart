@@ -1,5 +1,8 @@
 import 'dart:async';
 
+import 'package:flutter/services.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/app/home_tab_cubit.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/money/money_formatter.dart';
@@ -19,9 +22,6 @@ import 'package:zerotwoone_trade/ui/molecules/instrument_avatar.dart';
 import 'package:zerotwoone_trade/ui/molecules/primary_button.dart';
 import 'package:zerotwoone_trade/ui/molecules/stat_tile.dart';
 import 'package:zerotwoone_trade/ui/molecules/surface_card.dart';
-import 'package:flutter/services.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Result of a submitted order: what executed, at which price, and what it
 /// did to the balance and position.

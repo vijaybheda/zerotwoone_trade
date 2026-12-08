@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
@@ -21,8 +23,6 @@ import 'package:zerotwoone_trade/ui/molecules/underline_tabs.dart';
 import 'package:zerotwoone_trade/ui/organisms/confirm_dialog.dart';
 import 'package:zerotwoone_trade/ui/organisms/name_dialog.dart';
 import 'package:zerotwoone_trade/ui/organisms/state_view.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 class WatchlistScreen extends StatelessWidget {
   const WatchlistScreen({super.key});

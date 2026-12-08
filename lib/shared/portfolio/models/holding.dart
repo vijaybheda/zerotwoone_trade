@@ -1,6 +1,6 @@
+import 'package:equatable/equatable.dart';
 import 'package:zerotwoone_trade/core/json/json_reader.dart';
 import 'package:zerotwoone_trade/core/money/money.dart';
-import 'package:equatable/equatable.dart';
 
 /// An open position. Cost is tracked as the exact total paid, so the average
 /// cost is derived and never accumulates rounding error.

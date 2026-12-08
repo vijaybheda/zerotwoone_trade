@@ -1,12 +1,12 @@
+import 'package:bloc/bloc.dart';
+import 'package:bloc_concurrency/bloc_concurrency.dart';
+import 'package:equatable/equatable.dart';
 import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument_catalog.dart';
 import 'package:zerotwoone_trade/shared/market/models/market_snapshot.dart';
 import 'package:zerotwoone_trade/shared/market/models/quote.dart';
 import 'package:zerotwoone_trade/shared/market/repositories/market_data_repository.dart';
 import 'package:zerotwoone_trade/shared/settings/settings_repository.dart';
-import 'package:bloc/bloc.dart';
-import 'package:bloc_concurrency/bloc_concurrency.dart';
-import 'package:equatable/equatable.dart';
 
 sealed class MarketEvent {
   const MarketEvent();

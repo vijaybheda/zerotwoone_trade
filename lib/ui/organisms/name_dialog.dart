@@ -1,6 +1,6 @@
-import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 
 /// Single-field name prompt. Returns the trimmed name, or `null` if
 /// cancelled. [validate] returns an error message or `null` when valid.

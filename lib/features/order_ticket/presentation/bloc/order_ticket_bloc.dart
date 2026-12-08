@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:bloc/bloc.dart';
+import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 import 'package:zerotwoone_trade/features/order_ticket/presentation/bloc/order_ticket_state.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument.dart';
@@ -9,8 +11,6 @@ import 'package:zerotwoone_trade/shared/portfolio/models/order.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/order_result.dart';
 import 'package:zerotwoone_trade/shared/portfolio/models/portfolio.dart';
 import 'package:zerotwoone_trade/shared/portfolio/repositories/portfolio_repository.dart';
-import 'package:bloc/bloc.dart';
-import 'package:bloc_concurrency/bloc_concurrency.dart';
 
 sealed class OrderTicketEvent {
   const OrderTicketEvent();

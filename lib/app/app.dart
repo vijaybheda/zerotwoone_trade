@@ -1,3 +1,5 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/app/app_dependencies.dart';
 import 'package:zerotwoone_trade/app/home_shell.dart';
 import 'package:zerotwoone_trade/app/home_tab_cubit.dart';
@@ -8,8 +10,6 @@ import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_event.dart';
 import 'package:zerotwoone_trade/shared/market/bloc/market_bloc.dart';
 import 'package:zerotwoone_trade/shared/settings/theme_cubit.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 class App extends StatelessWidget {
   const App({required this.dependencies, super.key});

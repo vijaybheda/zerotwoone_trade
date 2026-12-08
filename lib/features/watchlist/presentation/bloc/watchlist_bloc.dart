@@ -1,3 +1,5 @@
+import 'package:bloc/bloc.dart';
+import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/logging/app_logger.dart';
 import 'package:zerotwoone_trade/core/storage/load_notice.dart';
@@ -5,8 +7,6 @@ import 'package:zerotwoone_trade/features/watchlist/models/watchlist.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_event.dart';
 import 'package:zerotwoone_trade/features/watchlist/presentation/bloc/watchlist_state.dart';
 import 'package:zerotwoone_trade/features/watchlist/repositories/watchlist_repository.dart';
-import 'package:bloc/bloc.dart';
-import 'package:bloc_concurrency/bloc_concurrency.dart';
 
 /// Watchlist CRUD and ordering. Every edit is applied to state first, then
 /// persisted; reorders are debounced because a drag can fire many moves.

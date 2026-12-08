@@ -1,8 +1,8 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/shared/market/models/instrument.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_network_image.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Round company logo, or a monogram while it loads, when it fails, or when
 /// the instrument has no logo (indices).

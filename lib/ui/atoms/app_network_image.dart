@@ -1,7 +1,7 @@
-import 'package:zerotwoone_trade/core/images/image_cache_service.dart';
-import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:fast_cached_network_image/fast_cached_network_image.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:zerotwoone_trade/core/images/image_cache_service.dart';
+import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 
 /// A square network image with explicit loading and error states.
 ///

@@ -1,5 +1,5 @@
-import 'package:zerotwoone_trade/shared/market/models/quote.dart';
 import 'package:equatable/equatable.dart';
+import 'package:zerotwoone_trade/shared/market/models/quote.dart';
 
 /// Feed settings shared by the engine, the bloc and the settings sheet.
 class FeedConfig extends Equatable {

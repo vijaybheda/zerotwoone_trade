@@ -1,6 +1,6 @@
-import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 
 /// Decorative SVG illustration for empty and error states.
 class AppIllustration extends StatelessWidget {

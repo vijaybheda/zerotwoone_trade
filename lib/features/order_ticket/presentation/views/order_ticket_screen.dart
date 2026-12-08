@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/navigation/app_navigator.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
@@ -18,8 +20,6 @@ import 'package:zerotwoone_trade/ui/atoms/app_icon.dart';
 import 'package:zerotwoone_trade/ui/molecules/info_card.dart';
 import 'package:zerotwoone_trade/ui/molecules/primary_button.dart';
 import 'package:zerotwoone_trade/ui/molecules/segmented_toggle.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Buy/Sell market order ticket for one instrument.
 class OrderTicketScreen extends StatelessWidget {

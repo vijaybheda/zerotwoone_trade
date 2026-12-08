@@ -1,10 +1,10 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_illustration.dart';
 import 'package:zerotwoone_trade/ui/atoms/app_loader.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Loading, error and empty states with one consistent layout.
 class StateView extends StatelessWidget {

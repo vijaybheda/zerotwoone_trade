@@ -1,7 +1,7 @@
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
 import 'package:zerotwoone_trade/core/theme/app_colors.dart';
 import 'package:zerotwoone_trade/core/theme/app_spacing.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// "● Live" when the feed runs, "● Paused" in grey when it does not.
 class LiveDot extends StatelessWidget {

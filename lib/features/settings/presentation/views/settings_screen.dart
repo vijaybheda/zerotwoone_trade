@@ -1,3 +1,6 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zerotwoone_trade/core/constants/app_assets.dart';
 import 'package:zerotwoone_trade/core/constants/app_config.dart';
 import 'package:zerotwoone_trade/core/constants/app_strings.dart';
@@ -13,9 +16,6 @@ import 'package:zerotwoone_trade/ui/molecules/page_header.dart';
 import 'package:zerotwoone_trade/ui/molecules/segmented_toggle.dart';
 import 'package:zerotwoone_trade/ui/organisms/confirm_dialog.dart';
 import 'package:zerotwoone_trade/ui/organisms/settings_group.dart';
-import 'package:flutter/foundation.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:material_ui/material_ui.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});

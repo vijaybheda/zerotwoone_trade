@@ -1,5 +1,5 @@
-import 'package:zerotwoone_trade/core/money/money.dart';
 import 'package:equatable/equatable.dart';
+import 'package:zerotwoone_trade/core/money/money.dart';
 
 /// A ratio in basis points (100 bps = 1%), computed with integer maths.
 class BasisPoints extends Equatable implements Comparable<BasisPoints> {

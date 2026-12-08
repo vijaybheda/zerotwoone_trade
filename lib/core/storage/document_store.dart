@@ -2,11 +2,11 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:zerotwoone_trade/core/constants/app_config.dart';
-import 'package:zerotwoone_trade/core/storage/storage_failure.dart';
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
+import 'package:zerotwoone_trade/core/constants/app_config.dart';
+import 'package:zerotwoone_trade/core/storage/storage_failure.dart';
 
 /// A document read from disk, and whether the primary copy had to be
 /// replaced by its backup.
